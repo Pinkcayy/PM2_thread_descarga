@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TrabajoClase</string>
+    <string name="tv_iniciando_descarga">Iniciando la descarga en breve. . .</string>
+    <string name="descarga_completada">Descarga completada</string>
+</resources>
